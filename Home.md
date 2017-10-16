@@ -12,3 +12,15 @@ sudo modprobe wl
 sudo modprobe b43 - заработало!!!
 
 sudo apt-get remove --purge bcmwl-kernel-source - ибо при запуске перебивал b43. мб команда не правильная, по памяти
+
+
+
+
+### Установка npm
+
+sudo mkdir /usr/lib/nodejs
+sudo tar -xJvf node-v6.5.0-linux-x64.tar.xz -C /usr/lib/nodejs 
+sudo mv /usr/lib/nodejs/node-v6.5.0-linux-x64 /usr/lib/nodejs/node-v6.5.0
+sudo ln -s /usr/lib/nodejs/node-v6.11.4/bin/node /usr/bin/node
+sudo npm i -g npm@latest
+
