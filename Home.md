@@ -13,6 +13,8 @@ sudo modprobe b43 - заработало!!!
 
 sudo apt-get remove --purge bcmwl-kernel-source - ибо при запуске перебивал b43. мб команда не правильная, по памяти
 
+# install guake
+sudo apt-get install guake
 
 
 
