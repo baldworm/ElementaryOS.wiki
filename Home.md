@@ -18,17 +18,15 @@ sudo apt-get install guake
 
 
 
-### Установка npm
+### Установка nvm,npm
 
-sudo mkdir /usr/lib/nodejs
-
-sudo tar -xJvf node-v6.5.0-linux-x64.tar.xz -C /usr/lib/nodejs 
-
-sudo mv /usr/lib/nodejs/node-v6.5.0-linux-x64 /usr/lib/nodejs/node-v6.5.0
-
-sudo ln -s /usr/lib/nodejs/node-v6.11.4/bin/node /usr/bin/node
-
-sudo npm i -g npm@latest
+sudo apt-get update
+sudo apt-get install build-essential libssl-dev
+curl -sL https://raw.githubusercontent.com/creationix/nvm/v0.31.0/install.sh -o install_nvm.sh
+bash install_nvm.sh
+source ~/.profile
+nvm install 8.9.4
+nvm use 8
 
 ### thinks to do
 # gbedi
