@@ -18,7 +18,7 @@ sudo apt-get install guake
 
 
 
-### Установка nvm,npm
+# Установка nvm,npm
 
 sudo apt-get update
 sudo apt-get install build-essential libssl-dev
@@ -27,6 +27,12 @@ bash install_nvm.sh
 source ~/.profile
 nvm install 8.9.4
 nvm use 8
+
+# Установка IDEA
+sudo apt install ubuntu-make
+umake ide idea-ultimate
+
+
 
 ### thinks to do
 # gbedi
