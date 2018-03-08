@@ -38,5 +38,9 @@
 >`sudo apt-get update`
 >
 >`sudo apt-get install elementary-tweaks`
-
-
+#### Guake
+>`sudo apt-get install guake`
+#### GDebi package installer
+>`sudo apt install gdebi`
+#### Midnight commander
+>`sudo apt-get install mc`
