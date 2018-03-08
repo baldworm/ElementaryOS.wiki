@@ -71,3 +71,19 @@
 >`sudo apt dist-upgrade`
 >
 >`umake ide idea-ultimate`
+#### Установка Жестов
+>`sudo gpasswd -a $USER input`
+>
+>`sudo apt-get install xdotool wmctrl libinput-tools`
+>
+>`git clone http://github.com/bulletmark/libinput-gestures`
+>
+>`cd libinput-gestures`
+>
+>`sudo ./libinput-gestures-setup install`
+#### Установка fingerprint
+>`sudo add-apt-repository ppa:fingerprint/fingerprint-gui`
+>
+>`sudo apt-get update`
+>
+
