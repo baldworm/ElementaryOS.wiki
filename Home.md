@@ -1,3 +1,5 @@
+# Заставляем wifi работать
+
 sudo apt-get firmware-b43-installer - не помогло
 
 sudo apt-get update
