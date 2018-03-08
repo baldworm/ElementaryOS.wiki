@@ -1,0 +1,42 @@
+#После установки elementary os 0.4.1
+
+>`sudo apt update`
+
+>`sudo apt upgrade`
+
+>`sudo apt install software-properties-gtk`
+
+>`sudo software-properties-gtk`
+
+>`sudo apt update`
+
+>`sudo apt upgrade`
+####Значок нвидиа
+>`sudo add-apt-repository ppa:nilarimogard/webupd8`
+>
+>`sudo apt-get update`
+>
+>`sudo apt-get install prime-indicator`
+###Установка драйверов интел
+> `cd /tmp/`
+> 
+>`wget http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git/tree/i915/skl_guc_ver6_1.bin`
+>
+>`wget http://git.kernel.org/cgit/linux/kernel/git/firmware/linux-firmware.git/tree/i915/kbl_dmc_ver1_01.bin`
+>
+>`sudo cp /tmp/kbl_dmc_ver1_01.bin /lib/firmware/i915/kbl_dmc_ver1.bin`
+>
+>`sudo cp /tmp/skl_guc_ver6_1.bin /lib/firmware/i915/skl_guc_ver6.bin`
+>
+>`sudo  update-initramfs -k $(uname -r) -u`
+
+### System monitor
+>`sudo apt install gnome-system-monitor`
+### Tweaks
+>`sudo add-apt-repository ppa:philip.scott/elementary-tweaks`
+>
+>`sudo apt-get update`
+>
+>`sudo apt-get install elementary-tweaks`
+
+
