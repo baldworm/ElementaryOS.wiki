@@ -99,14 +99,14 @@
 >
 >`sudo apt-get install sublime-text-installer`
 
-### Tomcat
+### Tomcat ([link](https://community.vscale.io/hc/ru/community/posts/211836285-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-Tomcat-9-%D0%BD%D0%B0-Ubuntu-16-04))
 >`sudo groupadd tomcat`
 >
 >`sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat`
 >
 >`cd /tmp`
 >
->`curl -O http://apache.mirrors.ionfish.org/tomcat/tomcat-8/v8.5.5/bin/apache-tomcat-8.5.5.tar.gz`
+>`curl -O http://mirror.linux-ia64.org/apache/tomcat/tomcat-9/v9.0.11/bin/apache-tomcat-9.0.11.tar.gz`
 >
 >`sudo mkdir /opt/tomcat`
 >
