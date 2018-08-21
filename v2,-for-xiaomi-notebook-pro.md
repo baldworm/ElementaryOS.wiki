@@ -99,3 +99,32 @@
 >
 >`sudo apt-get install sublime-text-installer`
 
+### Tomcat
+>`sudo groupadd tomcat`
+>
+>`sudo useradd -s /bin/false -g tomcat -d /opt/tomcat tomcat`
+>
+>`cd /tmp`
+>
+>`curl -O http://apache.mirrors.ionfish.org/tomcat/tomcat-8/v8.5.5/bin/apache-tomcat-8.5.5.tar.gz`
+>
+>`sudo mkdir /opt/tomcat`
+>
+>`sudo tar xzvf apache-tomcat-8*tar.gz -C /opt/tomcat --strip-components=1`
+>
+>`cd /opt/tomcat`
+>
+>#Give the tomcat group ownership over the entire installation directory:
+>
+>`sudo chgrp -R tomcat /opt/tomcat`
+>
+>#Next, give the tomcat group read access to the conf directory and all of its contents, and execute access to the directory itself:
+>
+>`sudo chmod -R g+r conf`
+>
+>`sudo chmod g+x conf`
+>
+>#Make the tomcat user the owner of the webapps, work, temp, and logs directories:
+>
+>`sudo chown -R tomcat webapps/ work/ temp/ logs/`
+
